@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfolio of Dheetchana K K — Aspiring Software Developer and B.E. Computer Science and Engineering student at KPR Institute of Engineering and Technology."
+  />
+  <title>Dheetchana K K | Intro &amp; Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Shared Sticky Top Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand" aria-label="Dheetchana K K Home">
+        <span class="brand-monogram" aria-hidden="true">DK</span>
+        <span class="brand-text">
+          <strong id="nav-brand-name">Dheetchana K K</strong>
+          <small>Software Developer</small>
+        </span>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link active" href="index.html" data-page-link="home" aria-current="page">Home</a></li>
+          <li><a class="nav-link" href="projects.html" data-page-link="projects">Projects</a></li>
+          <li><a class="nav-link" href="research.html" data-page-link="research">Research</a></li>
+          <li><a class="nav-link" href="about.html" data-page-link="about">Just Me</a></li>
+          <li><a class="nav-link" href="experience.html" data-page-link="experience">Experience</a></li>
+          <li><a class="nav-link" href="skills.html" data-page-link="skills">Skills</a></li>
+          <li><a class="nav-link" href="credentials.html" data-page-link="credentials">Credentials</a></li>
+          <li><a class="nav-link" href="contact.html" data-page-link="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to dark theme"
+          title="Toggle color theme"
+        >
+          <span class="theme-icon-sun" aria-hidden="true">☀</span>
+          <span class="theme-icon-moon" aria-hidden="true">☾</span>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+          aria-label="Open navigation menu"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer" hidden>
+      <nav aria-label="Mobile Navigation">
+        <ul class="mobile-nav-list">
+          <li><a class="nav-link mobile-nav-link active" href="index.html" data-page-link="home" aria-current="page">Home</a></li>
+          <li><a class="nav-link mobile-nav-link" href="projects.html" data-page-link="projects">Projects</a></li>
+          <li><a class="nav-link mobile-nav-link" href="research.html" data-page-link="research">Research</a></li>
+          <li><a class="nav-link mobile-nav-link" href="about.html" data-page-link="about">Just Me</a></li>
+          <li><a class="nav-link mobile-nav-link" href="experience.html" data-page-link="experience">Experience</a></li>
+          <li><a class="nav-link mobile-nav-link" href="skills.html" data-page-link="skills">Skills</a></li>
+          <li><a class="nav-link mobile-nav-link" href="credentials.html" data-page-link="credentials">Credentials</a></li>
+          <li><a class="nav-link mobile-nav-link" href="contact.html" data-page-link="contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Intro Hero Section -->
+    <section class="hero-section" aria-labelledby="hero-name">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="container hero-grid hero-grid-portrait">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="hero-status-text">Open to Software Development &amp; AI Opportunities</span>
+          </div>
+
+          <h1 class="hero-title" id="hero-name">Dheetchana K K</h1>
+          <p class="hero-role" id="hero-role">
+            Aspiring Software Developer · B.E. Computer Science and Engineering
+          </p>
+          <p class="hero-institution" id="hero-institution">
+            KPR Institute of Engineering and Technology
+          </p>
+
+          <p class="hero-objective reading-measure" id="hero-objective">
+            Motivated Computer Science and Engineering student interested in software development,
+            problem-solving, and emerging technologies—building clean, practical systems and data-driven solutions.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="projects.html" class="btn btn-primary">Explore Projects</a>
+            <a href="research.html" class="btn btn-secondary">View Research</a>
+            <a href="about.html" class="btn btn-outline">Just Me</a>
+            <a href="experience.html" class="btn btn-outline">Experience</a>
+            <a href="skills.html" class="btn btn-outline">Skills</a>
+            <a href="credentials.html" class="btn btn-outline">Credentials</a>
+            <a href="contact.html" class="btn btn-outline">Contact</a>
+          </div>
+
+          <div class="hero-social-links" id="hero-social-links" aria-label="Profile Links"></div>
+        </div>
+
+        <!-- Cutout-Ready Portrait Slot -->
+        <div class="hero-portrait-stage" id="hero-portrait-stage">
+          <div class="portrait-aura" aria-hidden="true"></div>
+          <img
+            id="hero-portrait-img"
+            class="portrait-img"
+            src=""
+            alt="Portrait of Dheetchana K K"
+            hidden
+          />
+          <div class="portrait-fallback" id="hero-portrait-fallback" aria-label="Dheetchana K K Portrait Placeholder">
+            <div class="portrait-fallback-badge">DK</div>
+            <div class="portrait-fallback-meta">
+              <strong>Dheetchana K K</strong>
+              <span>B.E. CSE · KPRIET</span>
+              <small>Set <code>PROFILE_DATA.portraitSrc</code> in <code>script.js</code> for a transparent cutout portrait</small>
+            </div>
+          </div>
+          <div class="portrait-floating-pill">
+            <span class="mono-label">CGPA 9.6</span>
+            <span>ICRFCS 2027 Author</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Philosophy Quote Section -->
+    <section class="section quote-section" aria-label="Guiding Philosophy">
+      <div class="container">
+        <figure class="quote-banner">
+          <span class="mono-label">PHILOSOPHY</span>
+          <blockquote>
+            “Genius is one percent inspiration and ninety-nine percent perspiration.”
+          </blockquote>
+          <figcaption>— Thomas Edison</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Key Highlights & Page Gateways -->
+    <section class="section section-alt" aria-labelledby="overview-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">AT A GLANCE</span>
+            <h2 class="section-title" id="overview-heading">Highlights &amp; Explore</h2>
+          </div>
+          <p class="section-subtitle">
+            Academic excellence, peer-reviewed machine learning research, and hands-on engineering work.
+          </p>
+        </div>
+
+        <div class="home-highlights-row" id="hero-highlights-grid"></div>
+
+        <div class="gateway-grid">
+          <a href="projects.html" class="gateway-card">
+            <span class="mono-label">01 · PROJECTS</span>
+            <h3>Applied Software &amp; ML Builds</h3>
+            <p>
+              Explore domain-filtered builds across recommendation systems, phishing URL screening,
+              and GPS vehicle security.
+            </p>
+            <span class="gateway-cta">Browse Projects →</span>
+          </a>
+
+          <a href="research.html" class="gateway-card">
+            <span class="mono-label">02 · RESEARCH</span>
+            <h3>ICRFCS 2027 Conference Paper</h3>
+            <p>
+              Read about our temporal lag-based ensemble framework on Online Retail II achieving
+              test ROC-AUC 0.910–0.926.
+            </p>
+            <span class="gateway-cta">Read Research →</span>
+          </a>
+
+          <a href="about.html" class="gateway-card">
+            <span class="mono-label">03 · JUST ME</span>
+            <h3>Background, Credentials &amp; Contact</h3>
+            <p>
+              View internships, competition wins, leadership roles, skills, certifications,
+              life beyond work, and direct contact options.
+            </p>
+            <span class="gateway-cta">Get to Know Me →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong id="footer-name">Dheetchana K K</strong>
+        <p>B.E. Computer Science and Engineering · KPR Institute of Engineering and Technology</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="research.html">Research</a>
+        <a href="about.html">Just Me</a>
+        <a href="experience.html">Experience</a>
+        <a href="skills.html">Skills</a>
+        <a href="credentials.html">Credentials</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div class="footer-meta">
+        <span>© <span id="footer-year">2026</span> Dheetchana K K</span>
+        <a href="#site-header" class="back-to-top" aria-label="Back to top">↑ Top</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
